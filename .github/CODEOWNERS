@@ -1,0 +1,9 @@
+# Default code owner for all files
+* @ali-ezz
+
+# Java and Maven source files
+/Ali-Ezz-all-project/pom.xml @ali-ezz
+/Ali-Ezz-all-project/src/** @ali-ezz
+/Ali-Ezz-all-project/src/main/resources/** @ali-ezz
+/README.md @ali-ezz
+/.github/** @ali-ezz

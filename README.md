@@ -1,92 +1,65 @@
 # Course Management System
 
-A modular, object-oriented JavaFX application for managing every aspect of an academic course lifecycle. Developed as part of the **Advanced Programming** course at **Helwan National University**, this system provides tailored interfaces for administrators, instructors, and students—and persists all data via Java serialization.
+A JavaFX-based academic course management system for administrators, instructors, and students.
 
----
+[![License](https://img.shields.io/github/license/ali-ezz/course-management-system)](LICENSE)
+[![Language](https://img.shields.io/github/languages/top/ali-ezz/course-management-system)](https://github.com/ali-ezz/course-management-system)
+[![Issues](https://img.shields.io/github/issues/ali-ezz/course-management-system)](https://github.com/ali-ezz/course-management-system/issues)
 
-## 📌 Overview
+## Summary
 
-Managing courses, enrollments, assignments, and grades can be complex. This application streamlines the process by offering:
+This repository contains a JavaFX application for managing course workflows, including user roles, course enrollment, assignment tracking, and grade management.
 
-- **Role-based Dashboards**
-  - 👨‍💼 Admin: User management, course creation, grade oversight, and audit logging.
-  - 👨‍🏫 Instructor: Assignment creation, grade entry, and class roster management.
-  - 👨‍🎓 Student: Course enrollment, assignment submission, and grade review.
+## Project layout
 
-- **Persistent Data Storage**
-  - All entities (users, courses, enrollments, assignments, grades) are stored using `.ser` files.
+- `Ali-Ezz-all-project/pom.xml` — Maven build configuration
+- `Ali-Ezz-all-project/src/main/java/com/coursemanagement/` — application source code
+- `Ali-Ezz-all-project/src/main/resources/com/coursemanagement/` — JavaFX FXML views
+- `Ali-Ezz-all-project/users.ser`, `courses.ser`, `enrollments.ser`, `assignments.ser`, `grades.ser` — serialized sample data files
+- `.github/` — GitHub metadata, issue templates, pull request template, and code owners
+- `LICENSE` — project license
+- `CONTRIBUTING.md` — contribution guidelines
+- `CODE_OF_CONDUCT.md` — contributor behavior policy
+- `SECURITY.md` — security disclosure policy
+- `CHANGELOG.md` — repository changelog
 
-- **Intuitive JavaFX UI**
-  - Built with FXML layouts for clean separation of design and logic, enabling rapid prototyping and easy styling.
+## Features
 
----
+- Role-based dashboard support for administrators, instructors, and students
+- JavaFX user interface built with FXML
+- Persistent data storage using serialized Java objects
+- User authentication and authorization management
+- Assignment creation, enrollment tracking, and grade recording
+- Centralized logging and error handling
 
-## 📁 Project Structure
+## Prerequisites
 
-<pre>
-CourseManagementSystem/
-├── pom.xml                          # Maven build configuration
-├── nbactions.xml                    # NetBeans custom actions
-├── src/
-│   ├── main/
-│   │   ├── java/com/coursemanagement/
-│   │   │   ├── AdminUser.java
-│   │   │   ├── Assignment.java
-│   │   │   ├── AuthenticationManager.java
-│   │   │   ├── Course.java
-│   │   │   ├── CourseGrade.java
-│   │   │   ├── CourseManagementApp.java
-│   │   │   ├── FileStorageManager.java
-│   │   │   ├── LoggingUtil.java
-│   │   │   ├── Student.java
-│   │   │   └── ValidationUtil.java
-│   │   └── resources/com/coursemanagement/
-│   │       ├── primary.fxml
-│   │       └── secondary.fxml
-│   └── test/java/…                  # (optional) unit tests
-├── users.ser
-├── courses.ser
-├── enrollments.ser
-├── assignments.ser
-├── grades.ser
-└── instructor_assignments.ser
-</pre>
+- Java 21 or newer
+- Maven 3.8 or newer
+- Internet access for Maven dependency downloads
 
----
+## Build and run
 
-## ⚙️ Key Features
-
-### 1. Authentication & Authorization
-- Secure login, logout, and role checking.
-- `EnhancedAuthenticationManager` supports future multi-factor or OAuth extensions.
-
-### 2. Data Persistence
-- Generic `FileStorageManager` for reading/writing all `.ser` files.
-- Version-controlled serialized files for reproducibility.
-
-### 3. JavaFX Interface
-- Clean FXML layout-based GUI.
-- Dynamic dashboards based on user role.
-
-### 4. Error Handling & Logging
-- Centralized `LoggingUtil` for exception tracing and user activity.
-- `ErrorHandlingUtil` provides consistent, user-friendly messages.
-
-### 5. Extensibility
-- Clearly separated packages for OOP maintainability.
-- Easily extendable with new features (e.g., reports, schedules, messaging).
-
----
-
-## 🚀 How to Run
-
-### Requirements:
-- Java 11+  
-- Maven  
-- NetBeans or IntelliJ IDEA (preferred)
-
-### Steps:
 ```bash
 git clone https://github.com/ali-ezz/course-management-system.git
-cd course-management-system
+cd Course-Management-System/Ali-Ezz-all-project
 mvn clean javafx:run
+```
+
+## Contribution
+
+This repository accepts issues and pull requests. See `CONTRIBUTING.md` for contribution guidance, and use the provided issue templates to report bugs or request enhancements.
+
+## License
+
+This project is licensed under the MIT License. See `LICENSE` for details.
+
+## Further information
+
+For repository policies and project metadata, see:
+- `CONTRIBUTING.md`
+- `CODE_OF_CONDUCT.md`
+- `SECURITY.md`
+- `.github/ISSUE_TEMPLATE`
+- `.github/pull_request_template.md`
+

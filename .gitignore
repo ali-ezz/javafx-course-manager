@@ -1,0 +1,7 @@
+/Ali-Ezz-all-project/target/
+/Ali-Ezz-all-project/*.log
+*.class
+.DS_Store
+.idea/
+*.iml
+.vscode/
