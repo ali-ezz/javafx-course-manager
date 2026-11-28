@@ -1,7 +1,20 @@
-/Ali-Ezz-all-project/target/
-/Ali-Ezz-all-project/*.log
+# build output
+target/
 *.class
+# runtime data and logs created by the app
+logs/
+*.log
+*.log.*
+*.ser
+/users.txt
+/courses.txt
+/enrollments.txt
+/instructor_assignments.txt
+/assignments.txt
+/grades.txt
+# editors and OS
 .DS_Store
 .idea/
 *.iml
 .vscode/
+nbactions.xml
